@@ -32,14 +32,14 @@ Install dependencies
   pip install -r requirements.txt
 ```
 
-Start the server make sure you have java installed case 0 - 15 ,
-the number in the end of the line is the case number
+Start the server make sure you have java installed case 0 - 15,
+the number at the end of the line is the case number
 
 ```bash
      java -jar Ex4_Server_v0.0.jar 0
 ```
 
-***and on a diffrent terminal***
+***and on a different terminal***
 
 
 ```bash
@@ -62,14 +62,14 @@ press the image to go to the video
 
 ## Thought planning and execution 
 
-First we had to choose a language, we chose Python because it was faster to develop in Python than in Jaba a lesson we learned from previous assignments, however we had to do more sessions to understand what to do and what variables are going through, i.e. to strengthen communication. At the beginning of the task we had to think about what format to work in, and how in general the information flows in the software, how to access it, what names we call variables and cause uncertainty to become absolute certainty of a form of work. After we created a working skeleton of the software, we divided the task between us each what he does best. Daniel did the part of the algorithm, Jacob worked on the position of the Pokemon and a function that prevents the number of calls to move to go through the 10 times per second and on the display, Dolev worked on the combination of information between the two things so that they do not collide. And finally we managed to get to something that works well in a relatively short time. also python got us better resolts in the time comparison
+First, we had to choose a language, we chose Python because it was faster to develop in Python than in Jaba a lesson we learned from previous assignments, however, we had to do more sessions to understand what to do and what variables are going through, i.e. to strengthen communication. At the beginning of the task, we had to think about what format to work in, and how in general the information flows in the software, how to access it, what names we call variables and cause uncertainty to become absolute certainty of a form of work. After we created a working skeleton of the software, we divided the task between us each of what he does best. Daniel did the part of the algorithm, Jacob worked on the position of the Pokemon and a function that prevents the number of calls to move to go through the 10 times per second and on the display, Dolev worked on the combination of information between the two things so that they do not collide. And finally, we managed to get to something that works well in a relatively short time. also, python got us better results in the time comparison
 
 ## design patterns used
 ![image](https://user-images.githubusercontent.com/62290677/148535763-eb676c90-1722-4d5b-8a54-74770877f29e.png)
 
 
-- MVC - we seperated the calculation of the data from the importing and exporting the data from the server functions so that a function that run an algoritm only take care of calculation , and a function that deals with server only take care interacting with the server. inspired from React by using a single source of truth.
-- singleton - we used a singelton + state design patterns so that all the code is referencing one specific objects that are located in the file settings.py and in every use of them you need to import them to use them.
+- MVC - we separated the calculation of the data from the importing and exporting the data from the server functions so that a function that runs an algorithm only takes care of calculation and a function that deals with the server only take care interacting with the server. inspired from React by using a single source of truth.
+- singleton - we used Singelton + state design patterns so that all the code is referencing one specific object that is located in the file settings.py and in every use of them you need to import them to use them.
 
 
 ## Unit Tests
@@ -85,9 +85,9 @@ inside file Ex4Test.py
      calculates the next step and adds it to settings.move_list
      settings.move_list.append({"agent_id": agent.id , "next_node_id": next_node)
      *** note it will only add a move list when it is not exist
-     we chose the aproach of using greedy algorithm, that sends the agents to the closest pokemon by using the tsp function we made in ex3 to compare the pokemons and choose the agents paths
+     we chose the approach of using a greedy algorithm, that sends the agents to the closest pokemon by using the tsp function we made in ex3 to compare the pokemon's and choose the agents paths
  
-* pokemon.set_edge() - tell me where is the pokimon located on which edge so that we can tell what is the node we need to go in order the catch the pokemon.
+* pokemon.set_edge() - tell me where is the pokemon located on which edge so that we can tell what is node we need to go in order the catch the pokemon.
 
 
 
@@ -114,7 +114,7 @@ the project is about implementing graphs algorithm's:
 - ShortestPath()
 - Center()
 
-The software also has a gui to give easier use.
+The software also has a GUI to give easier use.
 
 
 ## Run Locally
@@ -147,7 +147,7 @@ mac
     python3 Ex4.py ./data_ex3/A0.json
 ```
 
-please watch the demo to know the specific input sytax.
+please watch the demo to know the specific input syntax.
 ## Gui Demo
 
 ![image](https://user-images.githubusercontent.com/62290677/147415610-540a000c-b81d-4b5d-a52a-782112ef570f.png)
@@ -164,16 +164,16 @@ please watch the demo to know the specific input sytax.
 
 ![image](https://user-images.githubusercontent.com/62290677/147556840-a31223db-600a-421b-b621-d58a03e749df.png)
 
-just follow the instructions in the Ex3.py , how to disable the gui and print the results you wish to check
+just follow the instructions in the Ex3.py, how to disable the GUI, and print the results you wish to check
 
 ## Lessons Learned
 
-we learned to work as a team with git and github.
-we learend that in order to work better we first need to to plan
+we learned to work as a team with git and GitHub.
+we learned that to work better we first need to plan
 before we start writing the code. 
 ## Unit Tests
 
-iside the [Tests directory](https://github.com/dolev146/Ex3/tree/main/Tests) you can see all the tests
+inside the [Tests directory](https://github.com/dolev146/Ex3/tree/main/Tests) you can see all the tests
 
 ![image](https://user-images.githubusercontent.com/62290677/147417425-0c38ae67-cb5f-4efe-bcf3-974d0867d4ac.png)
 
@@ -186,7 +186,7 @@ and took the result from the terminal for example:
 
 ![image](https://user-images.githubusercontent.com/62290677/147417688-f04ecc5c-e5cc-4d6c-92ea-6fae3eed0f6e.png)
 
-| comapre vs python     | table |
+| compare vs python     | table |
 | ----------- | ----------- |
 | ![image](https://user-images.githubusercontent.com/62290677/147417488-8c9dba7e-3e9e-4d24-9dde-a630725ea5fc.png)      | ![image](https://user-images.githubusercontent.com/62290677/147417549-6f459c83-7d12-40e8-b94c-4253f349d487.png) |
 | ![image](https://user-images.githubusercontent.com/62290677/147417580-6a682fe1-9343-48ee-b314-77a83e10a4a0.png)   | ![image](https://user-images.githubusercontent.com/62290677/147417605-0bd88385-5e85-4a2c-94b5-0efc25c9c5e3.png)        |
@@ -200,9 +200,9 @@ windows 10 pro
 
 ### data structure 
 
-the Graph captures the data in 4 Dictionaries . 
+the Graph captures the data in 4 Dictionaries. 
 * dictionary for the nodes  - implementing editing nodes by their id in O(1)
-* dictionary for the edges  - implementing editing edges by taking the sourse and destantion of the edge, and convert it to 1 string (```src_dest```) key that gives us the edge on O(1) and 2 other dictionaries for in and out edges.
+* dictionary for the edges  - implementing editing edges by taking the source and destination of the edge, and converting it to 1 string (```src_dest```) key that gives us the edge on O(1) and 2 other dictionaries for in and out edges.
 
 
 ### implemented classes 
@@ -216,9 +216,9 @@ the Graph captures the data in 4 Dictionaries .
 
 ### Algorithms functions 
  
-* center - This functions return the Node Id that in the center of the graph (relative to the rest of the vertices) and his distance.In this function we use the dijkstra algorithm to caculte the length from node to the other nodes and this help us to find the center node(vertex).
+* center - This functions return the Node Id that is in the center of the graph (relative to the rest of the vertices) and his distance. In this function, we use the Dijkstra algorithm to calculate the length from node to the other nodes and this helps us to find the center node(vertex).
  
-* tsp - This function get list of nodes(vertex) Id's and return list of nodes Id's that present the path that pass in the nodes that we get and the overall distance,also the function return "good" path and not path that pass to mach vertex and visit vertex that not necessaries .We use shortest_path function to find the best path from node to node.
+* tsp - This function gets a list of nodes(vertex) Id's and a return list of nodes Id's that present the path that pass in the nodes that we get and the overall distance, also the function return a "good" path and not the path that pass to each vertex and visit vertex that not necessaries. We use the shortest_path function to find the best path from node to node.
 
 * shortestPath - This function get src and dest Id and return Node list of all the Nodes Id's that in the shortest path in the same order as they show up in the path.
 
